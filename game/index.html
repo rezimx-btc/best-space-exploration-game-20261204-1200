@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starfall Survey — Explore the Kestrel Reach</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; background: #04060f; height: 100%;
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    color: #dfe8ff; overflow: hidden;
+  }
+  #wrap { position: relative; width: 960px; height: 540px; margin: 0 auto; top: 50%; transform: translateY(-50%); }
+  canvas { display: block; width: 960px; height: 540px; background: #04060f;
+           border: 1px solid #1d2b52; border-radius: 6px; box-shadow: 0 0 40px #0a1230; }
+  #hint {
+    position: absolute; left: 0; right: 0; bottom: -26px; text-align: center;
+    font-size: 12px; color: #6b7ca8; letter-spacing: .04em;
+  }
+  #hint b { color: #9db4e8; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="540"></canvas>
+  <div id="hint"><b>W A S D</b> fly &nbsp;·&nbsp; <b>SPACE</b> mining laser / interact &nbsp;·&nbsp; <b>E</b> scan pulse &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>M</b> mute &nbsp;·&nbsp; mouse for menus</div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
